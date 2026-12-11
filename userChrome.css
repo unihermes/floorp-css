@@ -174,10 +174,13 @@
   content: none !important;
 }
 
-/* The new-tab button's hover fill is as tall as a tab's shape (the strip less
-   the pills' 4px above and below), not the whole strip. */
+/* The new-tab button's hover fill is the address bar's height, level with its
+   bottom edge (the tab shapes' bottom inset), not the whole strip. */
 #tabs-newtab-button > .toolbarbutton-icon {
-  margin-block: 4px !important;
+  box-sizing: border-box !important;
+  height: var(--urlbar-height, 26px) !important;
+  align-self: flex-end !important;
+  margin-block: 0 4px !important;
 }
 
 
