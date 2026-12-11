@@ -103,7 +103,7 @@
   background-color: color-mix(in srgb, var(--toolbar-field-background-color) 85%, white) !important;
 }
 #nav-bar #urlbar[focused] > .urlbar-background {
-  box-shadow: inset 0 0 0 1.5px var(--color-accent-primary) !important;
+  box-shadow: inset 0 0 0 1px var(--color-accent-primary) !important;
 }
 #urlbar:not([focused]) .urlbar-input {
   color: color-mix(in srgb, var(--toolbar-field-text-color) 85%, white) !important;
