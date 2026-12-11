@@ -1,0 +1,74 @@
+/* Windows colours (not used on Linux)
+   Linux generates these from the shell's look (quickshell AppearanceSync) and
+   appends them to userChrome.css. This is a copy of the current dark look with
+   the values hardcoded, for a machine that has no shell. Load it after
+   userChrome.css (see README.md). */
+:root {
+  --lwt-accent-color: #121212 !important;
+  --lwt-text-color: #d0e2fa !important;
+  --text-color: #d0e2fa !important;
+  --toolbox-background-color: #121212 !important;
+  --toolbox-background-color-inactive: #121212 !important;
+  --toolbox-text-color: #d0e2fa !important;
+  --toolbox-text-color-inactive: #7a7a7a !important;
+  --toolbar-background-color: #1a1a1a !important;
+  --toolbar-text-color: #d0e2fa !important;
+  --toolbarbutton-icon-fill: #d0e2fa !important;
+  --toolbarbutton-background-color-hover: #242424 !important;
+  --toolbarbutton-background-color-active: #2a2a2a !important;
+  --toolbar-field-background-color: #242424 !important;
+  --toolbar-field-text-color: #d0e2fa !important;
+  --toolbar-field-border-color: transparent !important;
+  --toolbar-field-background-color-focus: #242424 !important;
+  --toolbar-field-text-color-focus: #d0e2fa !important;
+  --toolbar-field-border-color-focus: #5555c8 !important;
+  --lwt-toolbar-field-highlight: #5555c8 !important;
+  --lwt-toolbar-field-highlight-text: #ffffff !important;
+  --tab-background-color-selected: #1a1a1a !important;
+  --tab-selected-textcolor: #d0e2fa !important;
+  --tab-loading-fill: #5555c8 !important;
+  --tabs-navbar-separator-color: transparent !important;
+  --toolbarseparator-color: #303030 !important;
+  --chrome-content-separator-color: #303030 !important;
+  --panel-background-color: #242424 !important;
+  --panel-text-color: #d0e2fa !important;
+  --panel-border-color: #303030 !important;
+  --sidebar-background-color: #1a1a1a !important;
+  --sidebar-text-color: #d0e2fa !important;
+  --sidebar-border-color: #303030 !important;
+  --tabpanel-background-color: #0b0b0b !important;
+  --focus-outline-color: #5555c8 !important;
+  --color-accent-primary: #5555c8 !important;
+  --color-accent-primary-hover: #5555c8 !important;
+  --color-accent-primary-active: #5555c8 !important;
+  --color-accent-primary-selected: #5555c8 !important;
+  --button-text-color-primary: #ffffff !important;
+  --urlbarview-background-color-selected: #5555c8 !important;
+  --urlbarview-text-color-selected: #ffffff !important;
+  --sound-badge-background-color: #3a3a3a !important;
+  --sound-badge-background-color-hover: #4a4a4a !important;
+  --sound-badge-icon-color: #b4b4b4 !important;
+}
+:root, #tabbrowser-tabs, .tab-context-line {
+  --tab-line-color: #5555c8 !important;
+  --lwt-tab-line-color: #5555c8 !important;
+}
+menupopup, panel:not([type="arrow"]) {
+  --panel-background-color: #242424 !important;
+  --panel-text-color: #d0e2fa !important;
+  --panel-border-color: #303030 !important;
+}
+.tabbrowser-tab:is([selected], [multiselected]) .tab-background {
+  position: relative !important;
+  overflow: clip !important;
+}
+.tabbrowser-tab:is([selected], [multiselected]) .tab-context-line {
+  background-color: #5555c8 !important;
+  height: 2px !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  position: absolute !important;
+  inset: 0 0 auto !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
