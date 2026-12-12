@@ -204,7 +204,6 @@
    on a toolbar of the same shade (keybr's pale grey on a light look). These get a thin outline in the text
    colour, which contrasts with the toolbar or menu in any look. */
 .bookmark-item:is(
-  [image^="page-icon:https://www.hulu.com/"],
   [image^="page-icon:https://www.nerdfonts.com/"],
   [image^="page-icon:https://www.filmxy.vip/"],
   [image^="page-icon:https://www.keybr.com/"]
