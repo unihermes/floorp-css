@@ -18,6 +18,10 @@ user_pref("extensions.autoDisableScopes", 14);
 // layout.css.devPixelsPerPx left at -1
 user_pref("widget.wayland.fractional-scale.enabled", true);
 
+// the empty tab strip and bookmarks bar act as the title bar: double-click
+// maximizes or restores, a drag moves the window
+user_pref("browser.tabs.inTitlebar", 1);
+
 // No telemetry, data reporting or studies, and no Floorp experiments
 user_pref("datareporting.healthreport.uploadEnabled", false);
 user_pref("datareporting.policy.dataSubmissionEnabled", false);
