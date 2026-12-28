@@ -27,7 +27,8 @@
   --button-min-height-small: 20px !important;
 }
 .tab-icon-overlay:is([soundplaying], [muted], [activemedia-blocked]):not([crashed]) {
-  inset-inline-end: -11px !important;
+  /* 8px is as far as a pinned tab reaches past its icon; the tab clips the rest */
+  inset-inline-end: -8px !important;
   padding: 1.5px !important;
   background-color: var(--sound-badge-background-color) !important;
   background-image: none !important;
